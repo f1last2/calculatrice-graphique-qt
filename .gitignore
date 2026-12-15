@@ -1,0 +1,30 @@
+# Dossiers de compilation
+build/
+build-*/
+cmake-build-*/
+
+# Fichiers propres à ma machine (Qt Creator, VS Code)
+.qtcreator/
+.vscode/
+CMakeLists.txt.user*
+*.pro.user*
+*.autosave
+
+# Fichiers générés
+*.o
+*.obj
+*.exe
+*.dll
+moc_*
+ui_*.h
+qrc_*.cpp
+
+# Système et archives
+.DS_Store
+__MACOSX/
+Thumbs.db
+*.zip
+
+# Générés par qmake
+Makefile*
+.qmake.stash
